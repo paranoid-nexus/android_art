@@ -22,12 +22,14 @@ import android.os.Bundle;
 public class MainActivity extends Activity {
 
   private BitmapUse mBitmapUse;
+  private SoCodeUse mSoCodeUse;
 
   @Override
   public void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
 
     mBitmapUse = new BitmapUse();
+    mSoCodeUse = new SoCodeUse();
   }
 }
 
