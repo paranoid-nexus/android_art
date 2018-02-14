@@ -21,9 +21,13 @@ import android.os.Bundle;
 
 public class MainActivity extends Activity {
 
+  private BitmapUse mBitmapUse;
+
   @Override
   public void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
+
+    mBitmapUse = new BitmapUse();
   }
 }
 
