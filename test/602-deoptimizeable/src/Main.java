@@ -62,10 +62,10 @@ public class Main {
 
     public static void main(String[] args) throws Exception {
         System.loadLibrary(args[0]);
-        // Only test stack frames in compiled mode.
-        if (!hasOatFile() || isInterpreted()) {
-          disableStackFrameAsserts();
-        }
+        // TODO: Stack frame assertions are irrelevant in this test as we now
+        // always run JIT with debuggable. 685-deoptimizeable is the proper version
+        // of this test, but we keep this version around to diagnose a gcstress issue.
+        disableStackFrameAsserts();
         final HashMap<DummyObject, Long> map = new HashMap<DummyObject, Long>();
 
         // Single-frame deoptimization that covers partial fragment.
