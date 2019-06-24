@@ -16,12 +16,12 @@
 
 public class Main {
   public static void main(String[] args) {
-    SadByte.main();
-    SadShort.main();
-    SadShort2.main();
-    SadShort3.main();
-    SadChar.main();
-    SadInt.main();
-    SadLong.main();
+    SimdSadByte.main();
+    SimdSadShort.main();
+    SimdSadShort2.main();
+    SimdSadShort3.main();
+    SimdSadChar.main();
+    SimdSadInt.main();
+    SimdSadLong.main();
   }
 }
