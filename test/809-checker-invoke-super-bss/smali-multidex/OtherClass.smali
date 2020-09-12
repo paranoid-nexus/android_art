@@ -16,10 +16,11 @@
 .super LSuperClass;
 
 ## CHECK-START: void OtherClass.$noinline$foo() register (after)
-# TODO(ngeoffray): We should emit HInvokeStaticDirect
-## CHECK-DAG:     InvokeUnresolved method_name:OtherClass.$noinline$foo
+## CHECK-DAG:     InvokeStaticOrDirect dex_file_index:<<Index1:\d+>> method_name:SuperSuperClass.$noinline$foo
 ## CHECK-DAG:     InvokeStaticOrDirect dex_file_index:<<Index2:\d+>> method_name:SuperSuperClass.$noinline$foo
 ## CHECK-DAG:     InvokeStaticOrDirect dex_file_index:<<Index3:\d+>> method_name:SuperSuperClass.$noinline$foo
+## CHECK-EVAL:    <<Index1>> == <<Index2>>
+## CHECK-EVAL:    <<Index1>> == <<Index3>>
 .method public $noinline$foo()V
 .registers 1
     invoke-super {p0}, LOtherClass;->$noinline$foo()V
