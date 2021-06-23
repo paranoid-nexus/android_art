@@ -30,7 +30,7 @@ aidl_interface {
     host_supported: true,
     backend: {
         java: {
-            enabled: false,
+            enabled: true,
         },
         cpp: {
             enabled: false,
@@ -48,5 +48,6 @@ aidl_interface {
     unstable: true,
     visibility: [
         "//system/tools/aidl/build",
+        "//art:__subpackages__",
     ],
 }
