@@ -16,8 +16,11 @@
 
 package com.android.server.art;
 
-/** {@hide} */
+/** @hide */
 interface IArtd {
     // Test to see if the artd service is available.
     boolean isAlive();
+
+    /** Deletes artifacts and returns the released space, in bytes. */
+    long deleteArtifacts(in com.android.server.art.ArtifactsPath artifactsPath);
 }
